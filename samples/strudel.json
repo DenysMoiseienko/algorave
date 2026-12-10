@@ -1,7 +1,7 @@
 {
   "_base": "https://raw.githubusercontent.com/DenysMoiseienko/algorave/main/samples/",
-  "reak": [
-    "break.wav",
+  "break": [
+    "bulldozer.wav",
     "bonanza.wav",
     "think.wav"
   ]
